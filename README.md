@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #  Multi-Cancer Diagnosis from Medical Images Using Deep Learning
 
 
@@ -38,3 +39,7 @@ src/
 experiments/            # Logs and results
 reports/                # Final report & figures
 tests/                  # Unit tests
+=======
+# cancer-diagnosis-system
+Deep Learning-based Cancer Diagnosis System using CNN and medical imaging datasets
+>>>>>>> 9f76427c2c4cce8dfed8a049eba7fa9aabaf6ce0
